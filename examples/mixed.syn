@@ -1,0 +1,7 @@
+program Mixed {
+  let data = read_input();
+  compute(8);
+  write_output(data);
+  compute(3);
+  print(data);
+}
